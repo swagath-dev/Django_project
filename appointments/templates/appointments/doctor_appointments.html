@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Doctor Appointments</title>
+</head>
+<body>
+
+    <h1>Doctor Appointments</h1>
+
+    {% for appointment in appointments %}
+
+        <hr>
+
+        <p>
+            Patient:
+            {{ appointment.patient.username }}
+        </p>
+
+        <p>
+            Date:
+            {{ appointment.appointment_date }}
+        </p>
+
+        <p>
+            Time:
+            {{ appointment.appointment_time }}
+        </p>
+
+        <p>
+            Notes:
+            {{ appointment.notes }}
+        </p>
+
+    {% empty %}
+
+        <p>
+            No appointments found.
+        </p>
+
+    {% endfor %}
+
+</body>
+</html>
